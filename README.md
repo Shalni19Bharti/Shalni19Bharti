@@ -1,7 +1,7 @@
 <h1 align="left">Hi 👋, I'm Shalni Bharti</h1>
 <h3 align="left">I’m an Emerging Full Stack Developer — passionate about Java, IoT, and solving real-world problems through technology.</h3>
 
-- 🔭 I’m currently working at **AITOXR as a Software Developer.**
+- 🔭 I previously worked at AITOXR as a Software Developer for 10 Months.**
 
 - 🌱 I’m currently working on Full Stack including **React , Next.js , Supabase , TypeScript.**
 

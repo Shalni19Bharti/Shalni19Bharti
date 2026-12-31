@@ -16,7 +16,7 @@
 
 📫 Email: **shalnibharti315@gmail.com**
 
-📄 Resume Link: [View My Resume](https://drive.google.com/file/d/1yutvfRZH6DaF9ulhvvqNcVizq9H63NoK/view?usp=drivesdk)
+📄 Resume Link: [View My Resume](https://drive.google.com/file/d/1Rp2FLN-EAuDxN0LA3ejoiomp8I76LNob/view?usp=drivesdk)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
